@@ -1396,6 +1396,18 @@
       ]
     },
     {
+      "name": "primitive-forecast",
+      "type": "registry:block",
+      "title": "Primitive Forecast",
+      "description": "Start an approved four-week demand forecast and check the saved run after the browser closes.",
+      "files": [
+        {
+          "path": "registry/modules/primitive-forecast/module.json",
+          "type": "registry:file"
+        }
+      ]
+    },
+    {
       "name": "product-announcements",
       "type": "registry:block",
       "title": "Product Announcements",
