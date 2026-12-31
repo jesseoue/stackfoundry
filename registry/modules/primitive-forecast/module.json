@@ -1,0 +1,42 @@
+{
+  "name": "primitive-forecast",
+  "type": "integration",
+  "category": "workflow",
+  "title": "Primitive Forecast",
+  "description": "Start an approved four-week demand forecast and check the saved run after the browser closes.",
+  "dependencies": [
+    "@primitivesystemsdev/sdk@0.2.4",
+    "server-only@0.0.1"
+  ],
+  "devDependencies": [],
+  "registryDependencies": [
+    "background-jobs"
+  ],
+  "env": [
+    "PRIMITIVE_RUN_KEY",
+    "PRIMITIVE_READ_KEY"
+  ],
+  "files": [
+    {
+      "path": "apps/web/src/lib/primitive-forecast.ts",
+      "type": "registry:file"
+    },
+    {
+      "path": "apps/web/tests/primitive-forecast.test.mjs",
+      "type": "registry:file"
+    }
+  ],
+  "status": "experimental",
+  "maintenance": {
+    "skills": [
+      "primitive-forecast",
+      "primitive",
+      "nextjs"
+    ],
+    "rules": [
+      "require-explicit-approval",
+      "persist-before-send",
+      "read-original-run"
+    ]
+  }
+}

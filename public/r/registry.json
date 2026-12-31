@@ -3915,6 +3915,38 @@
       }
     },
     {
+      "name": "primitive-forecast",
+      "type": "registry:block",
+      "title": "Primitive Forecast",
+      "description": "Start an approved four-week demand forecast and check the saved run after the browser closes.",
+      "dependencies": [
+        "@primitivesystemsdev/sdk@0.2.4",
+        "server-only@0.0.1"
+      ],
+      "devDependencies": [],
+      "registryDependencies": [
+        "https://stackfoundry.dev/r/background-jobs.json"
+      ],
+      "files": [
+        {
+          "path": "apps/web/src/lib/primitive-forecast.ts",
+          "type": "registry:file",
+          "target": "apps/web/src/lib/primitive-forecast.ts"
+        },
+        {
+          "path": "apps/web/tests/primitive-forecast.test.mjs",
+          "type": "registry:file",
+          "target": "apps/web/tests/primitive-forecast.test.mjs"
+        }
+      ],
+      "meta": {
+        "category": "workflow",
+        "status": "experimental",
+        "maturity": "experimental",
+        "recommendedFor": []
+      }
+    },
+    {
       "name": "product-announcements",
       "type": "registry:block",
       "title": "Product Announcements",
